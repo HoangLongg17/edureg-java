@@ -24,7 +24,7 @@ class HocLucTest {
         "3.20, Giỏi",
         "3.21, Giỏi",
         "3.59, Giỏi",
-        "3.60, Giỏi",
+        "3.60, Xuất sắc",
         "3.61, Xuất sắc",
         "3.99, Xuất sắc",
         "4.00, Xuất sắc",
