@@ -1,0 +1,7 @@
+/target/
+/dotnet/**/bin/
+/dotnet/**/obj/
+/.nuget/
+.vs/
+*.user
+*.suo
