@@ -1,0 +1,15 @@
+{
+  "name": "buoi10-swag-labs-smoke",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:problem-user": "set SMOKE_USER=problem_user&& playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.0"
+  }
+}
